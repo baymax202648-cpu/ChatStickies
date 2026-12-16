@@ -1,0 +1,15 @@
+# Local user state, conversation caches, API keys, and logs (NEVER commit!)
+data/
+*.log
+
+# Build artifacts & release archives
+dist/
+*.exe
+*.pdb
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vs/
+*.user
